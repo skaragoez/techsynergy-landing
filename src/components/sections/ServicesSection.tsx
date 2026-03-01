@@ -82,7 +82,7 @@ export default function ServicesSection() {
         <div className="mb-12 flex items-start gap-4">
           {/* Decorative blob */}
           <div className="hidden lg:block">
-            <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+            <svg aria-hidden="true" width="40" height="40" viewBox="0 0 40 40" fill="none">
               <path
                 d="M20 0L24 8L32 4L28 12L36 16L28 20L32 28L24 24L20 32L16 24L8 28L12 20L4 16L12 12L8 4L16 8L20 0Z"
                 fill="#66B066"

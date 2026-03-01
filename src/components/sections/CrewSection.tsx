@@ -16,7 +16,7 @@ export default function CrewSection() {
         {/* Decorative blobs */}
         <div className="relative">
           <div className="absolute -left-4 top-1/2 hidden -translate-y-1/2 lg:block">
-            <svg width="30" height="30" viewBox="0 0 40 40" fill="none">
+            <svg aria-hidden="true" width="30" height="30" viewBox="0 0 40 40" fill="none">
               <path
                 d="M20 0L24 8L32 4L28 12L36 16L28 20L32 28L24 24L20 32L16 24L8 28L12 20L4 16L12 12L8 4L16 8L20 0Z"
                 fill="#66B066"
@@ -25,7 +25,7 @@ export default function CrewSection() {
             </svg>
           </div>
           <div className="absolute -right-4 top-1/3 hidden lg:block">
-            <svg width="25" height="25" viewBox="0 0 40 40" fill="none">
+            <svg aria-hidden="true" width="25" height="25" viewBox="0 0 40 40" fill="none">
               <path
                 d="M20 0L24 8L32 4L28 12L36 16L28 20L32 28L24 24L20 32L16 24L8 28L12 20L4 16L12 12L8 4L16 8L20 0Z"
                 fill="#F3BC4C"
@@ -47,6 +47,7 @@ export default function CrewSection() {
                   style={{ backgroundColor: member.color + "20", border: `3px solid ${member.color}40` }}
                 >
                   <svg
+                    aria-hidden="true"
                     width="60"
                     height="60"
                     viewBox="0 0 24 24"

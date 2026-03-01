@@ -49,7 +49,7 @@ export default function WhyChooseUsSection() {
         <div className="relative rounded-[35.386px] bg-[#F7F7FD] px-8 py-16 lg:px-16 lg:py-[70px]">
           {/* Decorative blobs */}
           <div className="absolute right-8 top-8 hidden lg:block">
-            <svg width="30" height="30" viewBox="0 0 40 40" fill="none">
+            <svg aria-hidden="true" width="30" height="30" viewBox="0 0 40 40" fill="none">
               <path
                 d="M20 0L24 8L32 4L28 12L36 16L28 20L32 28L24 24L20 32L16 24L8 28L12 20L4 16L12 12L8 4L16 8L20 0Z"
                 fill="#4AC0F2"
@@ -58,7 +58,7 @@ export default function WhyChooseUsSection() {
             </svg>
           </div>
           <div className="absolute bottom-8 left-8 hidden lg:block">
-            <svg width="25" height="25" viewBox="0 0 40 40" fill="none">
+            <svg aria-hidden="true" width="25" height="25" viewBox="0 0 40 40" fill="none">
               <path
                 d="M20 0L24 8L32 4L28 12L36 16L28 20L32 28L24 24L20 32L16 24L8 28L12 20L4 16L12 12L8 4L16 8L20 0Z"
                 fill="#66B066"

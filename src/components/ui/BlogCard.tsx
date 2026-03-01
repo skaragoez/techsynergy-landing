@@ -16,6 +16,7 @@ export default function BlogCard({
       <div
         className="mb-6 h-[236px] w-full rounded-[15px] bg-cover bg-center"
         style={{ backgroundColor: image }}
+        aria-hidden="true"
       />
       <h3 className="mb-3 text-[24px] font-medium leading-tight text-[#3D3D3D]">
         {title}

@@ -68,13 +68,14 @@ export default function Header() {
       {mobileOpen && (
         <div className="border-t border-gray-100 bg-white px-6 py-6 lg:hidden">
           <nav aria-label="Mobile navigation" className="flex flex-col gap-4">
-            <a href="#" aria-current="page" className="text-base font-semibold text-[#3056D3]">Home</a>
-            <a href="#about" className="text-base font-medium text-[#3D3D3D]">About us</a>
-            <a href="#services" className="text-base font-medium text-[#3D3D3D]">Services</a>
-            <a href="#contact" className="text-base font-medium text-[#3D3D3D]">Contact Us</a>
+            <a href="#" aria-current="page" className="text-base font-semibold text-[#3056D3]" onClick={() => setMobileOpen(false)}>Home</a>
+            <a href="#about" className="text-base font-medium text-[#3D3D3D]" onClick={() => setMobileOpen(false)}>About us</a>
+            <a href="#services" className="text-base font-medium text-[#3D3D3D]" onClick={() => setMobileOpen(false)}>Services</a>
+            <a href="#contact" className="text-base font-medium text-[#3D3D3D]" onClick={() => setMobileOpen(false)}>Contact Us</a>
             <a
               href="#contact"
               className="mt-2 inline-block rounded-[50px] bg-[#3171DE] px-[25px] py-[18px] text-center text-base font-medium text-white"
+              onClick={() => setMobileOpen(false)}
             >
               Schedule a Call
             </a>

@@ -15,7 +15,7 @@ export default function TestimonialCard({
 }: TestimonialCardProps) {
   return (
     <div className="flex min-w-[340px] max-w-[395px] flex-shrink-0 flex-col rounded-[21.655px] border border-[#F0F0F6] bg-white p-8 shadow-[var(--shadow-testimonial)]">
-      <div className="mb-4 text-[26px]">
+      <div className="mb-4 text-[26px]" aria-label="5 out of 5 stars" role="img">
         {"★★★★★"}
       </div>
       <h4 className="mb-3 font-[family-name:var(--font-dm-sans)] text-[24px] font-bold leading-tight text-[#1E1B39]">
